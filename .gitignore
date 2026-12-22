@@ -4,3 +4,4 @@ work/
 .env*
 *.log
 .DS_Store
+dados/

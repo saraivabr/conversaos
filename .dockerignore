@@ -1,0 +1,8 @@
+**
+!package.json
+!src/**
+!examples/assistente/*.js
+!docs/assets/simbolo.svg
+!servidor/*.js
+!servidor/package.json
+!servidor/package-lock.json

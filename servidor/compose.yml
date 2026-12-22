@@ -1,0 +1,27 @@
+# Sobe tudo com HTTPS automático: DOMINIO=zap.exemplo.com docker compose up -d --build
+services:
+  conversaos:
+    build:
+      context: ..
+      dockerfile: servidor/Dockerfile
+    restart: unless-stopped
+    environment:
+      DOMINIO: ${DOMINIO:?Diga o seu domínio no arquivo .env}
+      CONVERSAOS_SENHA: ${CONVERSAOS_SENHA:-}
+      CONVERSAOS_URL: ${CONVERSAOS_URL:-}
+      CONVERSAOS_MODELO: ${CONVERSAOS_MODELO:-}
+      CONVERSAOS_CHAVE: ${CONVERSAOS_CHAVE:-}
+      CONVERSAOS_MODELO_AUDIO: ${CONVERSAOS_MODELO_AUDIO:-}
+    volumes: ["dados:/dados"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+  https:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    command: caddy reverse-proxy --from ${DOMINIO} --to conversaos:8080
+    volumes: ["certificados:/data"]
+    depends_on: [conversaos]
+volumes:
+  dados:
+  certificados:

@@ -1,8 +1,8 @@
 # O sistema por dentro
 
-**Estágio 1: WhatsApp.** Este é o mapa de tudo o que o ConversaOS precisa ter para ser um sistema operacional conversacional completo: **11 áreas e 70 recursos**.
+**Estágio 1: WhatsApp.** Este é o mapa de tudo o que o ConversaOS precisa ter para ser um sistema operacional conversacional completo: **11 áreas e 72 recursos**.
 
-✅ já existe e tem teste (27) · 🟡 existe em parte (15) · ⬜ falta construir (28)
+✅ já existe e tem teste (28) · 🟡 existe em parte (16) · ⬜ falta construir (28)
 
 Nenhum recurso foi confirmado ainda em um celular de verdade pelo [roteiro no WhatsApp](../examples/whatsapp/README.md).
 
@@ -102,6 +102,7 @@ Os programas do sistema. Cada um é uma peça que se encaixa. *(versão 0.4)*
 | ✅ | **Contrato de ação** | qualquer serviço entra com duas funções: executar e conferir |
 | ✅ | **Arquivos locais** | listas e resumos, com comprovante |
 | ⬜ | **Ferramentas por MCP** | liga o que já existe no mundo da IA sem escrever tudo de novo |
+| ✅ | **Ser ferramenta de outra IA** | ChatGPT, Claude e Codex leem e enviam pelo seu WhatsApp, por [MCP](../servidor/README.md) |
 | ⬜ | **Agenda** | marcar, remarcar e lembrar |
 | ⬜ | **Pix** | cobrar na conversa e confirmar só quando o banco confirmar |
 | ⬜ | **Documentos** | criar, preencher e enviar |
@@ -156,6 +157,7 @@ O que ninguém vê e todo mundo sente. *(versão 0.2)*
 | ✅ | **Simulador** | testar uma conversa inteira sem celular |
 | ⬜ | **Painel do dono** | o que está rodando, o que falhou e quanto custou |
 | 🟡 | **Conexão trocável** | o núcleo não depende do WhatsApp; falta ligar a API oficial |
+| 🟡 | **Servidor próprio** | sobe com um comando, com painel e HTTPS; falta provar com um número de verdade |
 
 ## A ordem
 

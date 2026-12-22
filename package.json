@@ -17,7 +17,7 @@
   "files": ["src", "personas", "docs", "MANIFESTO.md", "SECURITY.md"],
   "scripts": {
     "start": "node --no-warnings examples/assistente/index.js",
-    "test": "node --test",
+    "test": "node --test test/*.test.js",
     "demo": "node examples/terminal.js",
     "comprovante": "node --no-warnings examples/teste/index.js"
   }

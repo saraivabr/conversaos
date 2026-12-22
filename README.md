@@ -94,6 +94,21 @@ Uma conversa inteira roda no terminal e cria um arquivo de verdade no seu comput
 
 Quer ver no celular? O [roteiro no WhatsApp](examples/whatsapp/README.md) mostra cada peça em nove testes, com um número de teste.
 
+## Ligue o seu WhatsApp ao ChatGPT, ao Claude e ao Codex
+
+Coloque o ConversaOS no seu servidor, leia o QR code e cole um endereço na sua IA. Ele fica online: nada precisa estar ligado no seu computador.
+
+```bash
+git clone https://github.com/saraivabr/conversaos.git
+cd conversaos/servidor
+echo "DOMINIO=zap.seudominio.com" > .env
+docker compose up -d --build
+```
+
+Depois é só pedir: *"o que a Ana me perguntou hoje? Responde que sim."* A mensagem só sai quando você aprova, no seu próprio WhatsApp. [Guia completo](servidor/README.md).
+
+A ligação não é a oficial da Meta e pode levar ao bloqueio do número: comece com um número de teste.
+
 ## Converse com ele
 
 O núcleo é nosso, sem depender de outro sistema de agentes. Escolha uma IA no formato da OpenAI que saiba usar ferramentas e converse pelo terminal. Com um modelo local no Ollama:
@@ -232,7 +247,7 @@ Aqui está o motor, reescrito para funcionar com qualquer persona. A voz e os da
 
 Versão 0.1. Ele não substitui o Android nem o Windows: é a camada que faz a conversa funcionar como sistema. Já funciona, mas a interface de programação ainda pode mudar.
 
-O foco do estágio 1 é um só: **fazer do WhatsApp um sistema completo**. O [mapa do sistema](docs/SISTEMA.md) mostra as 11 áreas e os 70 recursos, com o que já existe e o que falta:
+O foco do estágio 1 é um só: **fazer do WhatsApp um sistema completo**. O [mapa do sistema](docs/SISTEMA.md) mostra as 11 áreas e os 72 recursos, com o que já existe e o que falta:
 
 - [x] **0.1 · Peças:** painel, menus, ações, personas e comprovante
 - [ ] **0.2 · Conversa:** o núcleo já conversa e age; faltam foto, áudio testado e a prova no celular

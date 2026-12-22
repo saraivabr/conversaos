@@ -40,6 +40,10 @@ cd conversaos
 npm run demo
 ```
 
+## Connect your WhatsApp to ChatGPT, Claude and Codex
+
+Run ConversaOS on your own server with Docker, scan the QR code and paste one MCP address into your AI. Nothing runs on your computer. By default, every message waits for your approval in your own WhatsApp chat. It uses Baileys, not Meta's official API, so start with a test number. [Guide, in Portuguese](servidor/README.md).
+
 ## The five pieces
 
 - **Kernel:** our own agent loop. It joins split messages, uses tools, accepts corrections midway, asks before acting and resumes after a crash. Try it with `CONVERSAOS_URL=http://localhost:11434/v1 CONVERSAOS_MODELO=qwen3 npm start` ([docs, in Portuguese](docs/NUCLEO.md)).
