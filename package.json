@@ -12,7 +12,7 @@
     "./baileys": "./src/adapters/baileys.js",
     "./local-files": "./src/adapters/local-files.js"
   },
-  "files": ["src", "personas", "examples", "docs", "SECURITY.md"],
+  "files": ["src", "personas", "docs", "SECURITY.md"],
   "scripts": {
     "test": "node --test",
     "demo": "node examples/terminal.js"

@@ -127,3 +127,10 @@ test('dispose cancela o envio em curso e nada mais sai', async () => {
   assert.equal(panel.stepStart('b', { label: 'x' }), false);
   assert.deepEqual(log, []);
 });
+
+test('com etapas em paralelo, mostra a que ainda está andando', async () => {
+  const { panel, log } = setup();
+  panel.stepStart('a', { label: 'baixar' }); panel.stepStart('b', { label: 'conferir' });
+  panel.stepEnd('b'); await panel.flush();
+  assert.ok(log.at(-1)[1].endsWith('baixar'));
+});

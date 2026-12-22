@@ -46,6 +46,8 @@ npm run demo
 
 A demonstração cria um arquivo de verdade no seu computador e mostra onde ele está.
 
+Para ver no celular, com um número de teste, siga a [validação no WhatsApp](examples/whatsapp/README.md): são nove testes, um por peça.
+
 ## Use no seu projeto
 
 Ainda não está no npm. Instale pelo GitHub:

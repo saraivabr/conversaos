@@ -95,11 +95,13 @@ export function createProgressPanel({
 
   function caption() {
     if (waiting) return persona.copy[waiting];
-    const step = steps.get(current);
+    // Com etapas em paralelo, mostra uma que ainda está andando.
+    const id = steps.get(current)?.status === 'active' ? current : [...steps].findLast(([, step]) => step.status === 'active')?.[0] ?? current;
+    const step = steps.get(id);
     if (!step) return persona.copy.working;
     if (serious) return step.label;
-    if (!chosen.has(current)) chosen.set(current, pick(persona.captions[step.category] ?? persona.captions.default));
-    return clean(chosen.get(current).replaceAll('{step}', step.label), 120);
+    if (!chosen.has(id)) chosen.set(id, pick(persona.captions[step.category] ?? persona.captions.default));
+    return clean(chosen.get(id).replaceAll('{step}', step.label), 120);
   }
 
   function render() {
@@ -244,6 +246,7 @@ export function createProgressPanel({
       waiting = reason === 'approval' ? 'waitingApproval' : 'waitingChoice';
       return changed();
     },
+    /** Escreve já, sem esperar startDelayMs nem throttleMs. */
     flush: () => push().then(snapshot),
     /** outcome: done, failed, cancelled, unconfirmed, waitingApproval ou waitingChoice. result: o que a pessoa recebeu. */
     finish(value = 'done', { result: received } = {}) {
