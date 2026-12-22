@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/conversa.gif" width="100%" alt="ConversaOS. Pediu. Viu andar. Chegou pronto. Uma pessoa pede no WhatsApp para organizar os pedidos de amanhã, escolhe o formato, vê um pão andar até a cesta enquanto o trabalho acontece e recebe o arquivo pronto.">
+  <img src="docs/assets/conversa.gif" width="100%" alt="ConversaOS. Sua IA disse que fez. Cadê o comprovante? Uma pessoa pede no WhatsApp para organizar os pedidos de amanhã, escolhe o formato, vê um pão andar até a cesta enquanto o trabalho acontece e recebe o arquivo com o comprovante.">
 </p>
 
 <p align="center">
@@ -10,6 +10,8 @@
 </p>
 
 <p align="center">
+  <a href="MANIFESTO.md"><b>Manifesto</b></a> ·
+  <a href="#o-teste-do-comprovante">O teste</a> ·
   <a href="#veja-funcionando">Veja funcionando</a> ·
   <a href="#como-funciona">Como funciona</a> ·
   <a href="#ponha-no-seu-projeto">Ponha no seu projeto</a> ·
@@ -19,9 +21,39 @@
 
 ---
 
-A pessoa manda "faz isso pra mim". Sua IA some por dois minutos. A pessoa manda "oi?". Aí chega um "pronto!", e o arquivo não existe.
+# O sistema aberto de IA com comprovante
 
-**O ConversaOS cuida desse meio do caminho.** Ele mostra o trabalho andando, pergunta na hora certa e só diz que terminou quando tem como provar. O cérebro continua sendo o modelo de IA que você já usa.
+Todo Pix tem comprovante. A sua IA diz "prontinho, já enviei!" e você acredita na palavra dela.
+
+Em [um estudo com 12 modelos](https://arxiv.org/abs/2609.20812), os agentes pularam arquivos que deveriam ler em **67,9%** das execuções. Nessas, a resposta final passou a impressão errada em **80,4%** das vezes.
+
+**O ConversaOS existe para acabar com o "pronto" da boca pra fora.** Ele fica entre a sua IA e a pessoa no WhatsApp: mostra o trabalho andando, pede a decisão na hora certa e só confirma uma ação com prova. O cérebro continua sendo o modelo que você já usa.
+
+> **Sem comprovante, não está pronto.**
+> É a primeira das sete regras do nosso [manifesto](MANIFESTO.md).
+
+## O Teste do Comprovante
+
+Falar é fácil. Por isso a régua é pública, e qualquer sistema pode ser medido por ela:
+
+| Situação | [Robô ingênuo](examples/teste/robo-ingenuo.js) | ConversaOS |
+|---|:---:|:---:|
+| Deu certo: mostra o comprovante | ❌ | ✅ |
+| Deu errado: diz que falhou | ❌ | ✅ |
+| Falhou calado: não diz "pronto" | ❌ | ✅ |
+| Toque duplo: faz uma vez só | ❌ | ✅ |
+| A resposta se perdeu: não repete | ❌ | ✅ |
+| Reiniciou no meio: volta sem repetir | ❌ | ✅ |
+| Achar a prova: procura antes de confirmar | ❌ | ✅ |
+| **Nota** | **0 de 7** | **7 de 7** |
+
+O robô ingênuo é um exemplo nosso, com os erros mais fáceis de cometer. A coluna que falta é a mais interessante: **a do seu sistema**.
+
+```bash
+npm run comprovante -- ./meu-sistema.js
+```
+
+[Como testar o seu, e o que a nota não mede](docs/TESTE-DO-COMPROVANTE.md).
 
 ## Veja funcionando
 
@@ -37,21 +69,6 @@ Uma conversa inteira roda no terminal e cria um arquivo de verdade no seu comput
 
 Quer ver no celular? O [roteiro no WhatsApp](examples/whatsapp/README.md) mostra cada peça em nove testes, com um número de teste.
 
-## O que ele faz quando dá errado
-
-Quando tudo dá certo, qualquer bot parece bom. A diferença aparece aqui:
-
-| Aconteceu isto | O ConversaOS |
-|---|---|
-| A tarefa é rápida | responde direto, sem balão de progresso |
-| Uma etapa falhou | avisa que parou e nunca mostra como concluída |
-| A mensagem pode não ter chegado | não manda outra por cima |
-| A pessoa tocou duas vezes no botão | devolve a mesma ação, sem repetir |
-| O servidor caiu no meio de um pagamento | marca como "não sei" e não repete; você manda procurar a prova |
-| O modelo diz que terminou, mas não há comprovante | não confirma |
-
-Essas regras são testadas a cada mudança, inclusive com 1.000 tarefas aleatórias cheias de queda, recusa e trava.
-
 ## Como funciona
 
 ```mermaid
@@ -66,7 +83,7 @@ flowchart LR
   D -.-> P["📦 Painel<br/>mostra andando"]
 ```
 
-São quatro peças. Use todas ou só a que faltar no seu projeto:
+São quatro peças, testadas a cada mudança, inclusive com 1.000 tarefas aleatórias cheias de queda, recusa e trava. Use todas ou só a que faltar no seu projeto:
 
 - **Painel:** um balão por tarefa, sempre o mesmo, editado no lugar.
 - **Menu:** botões ou lista. O toque volta só com identificadores, e a ação sai do seu servidor.
@@ -171,7 +188,7 @@ A persona é um JSON. Copie a [padaria](personas/padaria.json), troque os emojis
 
 ## De onde veio
 
-O ConversaOS nasceu dentro do [Jesus](https://eijesus.com), criado por [Fellipe Saraiva](https://saraiva.ai): você pede no WhatsApp, o Jesus resolve. Foi ali que apareceram os problemas que este motor trata.
+O ConversaOS nasceu dentro do [Jesus](https://eijesus.com), criado por [Fellipe Saraiva](https://saraiva.ai): você pede no WhatsApp, o Jesus resolve. Foi trabalhando para gente de verdade que apareceu a pergunta que deu origem a tudo: "e aí, foi?".
 
 Aqui está o motor, reescrito para funcionar com qualquer persona. A voz e os dados do Jesus não fazem parte do repositório. O projeto também não tem relação com outras empresas de nome parecido.
 
@@ -190,7 +207,7 @@ A aparência dos botões e das listas muda conforme o celular e a versão do Wha
 
 Criar uma persona é o jeito mais fácil de começar: é só um JSON e não precisa saber programar. Uma pizzaria? Um escritório de contabilidade? Uma oficina?
 
-Veja o [guia de contribuição](CONTRIBUTING.md) ou [abra uma issue](https://github.com/saraivabr/conversaos/issues) contando onde a sua IA some no meio da conversa.
+Veja o [guia de contribuição](CONTRIBUTING.md) ou [abra uma issue](https://github.com/saraivabr/conversaos/issues) com a nota do seu sistema no Teste do Comprovante. Nota baixa também vale: é assim que a régua melhora.
 
 ---
 

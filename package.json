@@ -1,7 +1,7 @@
 {
   "name": "conversaos",
   "version": "0.1.0",
-  "description": "Motor aberto para assistentes que trabalham dentro da conversa: progresso honesto, menus e ações com comprovante.",
+  "description": "O sistema aberto de IA com comprovante: progresso honesto, escolhas e ações com prova, dentro do WhatsApp.",
   "type": "module",
   "license": "MIT",
   "engines": { "node": ">=22.14.0" },
@@ -10,11 +10,13 @@
   "exports": {
     ".": "./src/index.js",
     "./baileys": "./src/adapters/baileys.js",
-    "./local-files": "./src/adapters/local-files.js"
+    "./local-files": "./src/adapters/local-files.js",
+    "./teste": "./src/teste.js"
   },
-  "files": ["src", "personas", "docs", "SECURITY.md"],
+  "files": ["src", "personas", "docs", "MANIFESTO.md", "SECURITY.md"],
   "scripts": {
     "test": "node --test",
-    "demo": "node examples/terminal.js"
+    "demo": "node examples/terminal.js",
+    "comprovante": "node --no-warnings examples/teste/index.js"
   }
 }

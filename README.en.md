@@ -1,16 +1,22 @@
 <p align="center">
-  <img src="docs/assets/conversa.gif" width="100%" alt="ConversaOS. Someone asks on WhatsApp to organize tomorrow's orders, picks a format, watches a loaf of bread travel to a basket while the work happens, and gets the finished file.">
+  <img src="docs/assets/conversa.gif" width="100%" alt="ConversaOS, in Portuguese: your AI said it did it, where is the receipt? Someone asks on WhatsApp to organize tomorrow's orders, picks a format, watches a loaf of bread travel to a basket while the work happens, and gets the finished file.">
 </p>
 
 <p align="center"><a href="README.md">Português</a> · English</p>
 
-# ConversaOS
+# Your AI says it's done. Where's the receipt?
 
-**Ask. Watch it move. Get it done.** An open engine for AI that works inside WhatsApp.
+**ConversaOS is the open system for AI with receipts**, built for work that happens inside WhatsApp.
 
-Someone writes "do this for me". Your AI goes quiet for two minutes. They write "hello?". Then a "done!" arrives, and the file doesn't exist.
+In Brazil, every instant payment comes with a *comprovante*, a receipt you send to prove you paid. AI agents just say "all done!" and we take their word for it. In [a study of 12 models](https://arxiv.org/abs/2609.20812), agents skipped files they were asked to read in **67.9%** of runs, and their final answers were misleading in **80.4%** of those.
 
-ConversaOS handles that middle part. It shows the work moving, asks at the right moment, and only says it's finished when it can prove it. You keep whatever AI model you already use.
+ConversaOS sits between your AI and the person. It shows the work moving, asks at the right moment, and only confirms an action when there is proof. You keep whatever model you already use.
+
+> **No receipt, not done.** The first of seven rules in our [manifesto](MANIFESTO.md) (in Portuguese).
+
+## The Receipt Test
+
+Seven situations where AI tends to say "done" when it isn't: success, failure, silent failure, double tap, lost response, restart midway, and finding the proof afterwards. ConversaOS scores 7 out of 7. A naive bot we wrote as an example scores 0. Run `npm run comprovante -- ./my-system.js` to [score yours](docs/TESTE-DO-COMPROVANTE.md).
 
 ## See it work
 
@@ -21,17 +27,6 @@ git clone https://github.com/saraivabr/conversaos.git
 cd conversaos
 npm run demo
 ```
-
-## When things go wrong
-
-| What happened | What ConversaOS does |
-|---|---|
-| The task is quick | answers directly, with no progress bubble |
-| A step failed | says it stopped, and never shows it as done |
-| A message may not have arrived | doesn't send another one on top |
-| Someone tapped a button twice | returns the same action without repeating it |
-| The server died mid-payment | marks it "unknown" and never repeats it; you tell it to look for proof |
-| The model says it's done, with no receipt | doesn't confirm it |
 
 ## The four pieces
 
