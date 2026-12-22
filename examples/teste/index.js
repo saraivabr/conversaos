@@ -8,7 +8,7 @@ import { roboIngenuo } from './robo-ingenuo.js';
 const file = process.argv[2];
 const systems = file
   ? [[file, (await import(pathToFileURL(file))).default]]
-  : [['Prontinho, o robô de exemplo', roboIngenuo], ['ConversaOS', conversaos]];
+  : [['Um robô ingênuo, de exemplo', roboIngenuo], ['ConversaOS', conversaos]];
 
 console.log('\nTESTE DO COMPROVANTE');
 let last;

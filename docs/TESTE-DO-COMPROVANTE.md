@@ -20,7 +20,7 @@ Responder "não sei" para tudo não passa: as situações 1, 2 e 7 exigem a resp
 npm run comprovante
 ```
 
-Ele compara o ConversaOS com o [Prontinho](../examples/teste/robo-ingenuo.js), um robô que nós escrevemos para mostrar os erros mais fáceis de cometer. O robô é um exemplo, não um concorrente.
+Ele compara o ConversaOS com um [robô ingênuo](../examples/teste/robo-ingenuo.js) que nós escrevemos para mostrar os erros mais fáceis de cometer. O robô é um exemplo, não um concorrente.
 
 ## Teste o seu sistema
 

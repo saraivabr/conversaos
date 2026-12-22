@@ -1,24 +1,34 @@
 <p align="center">
-  <img src="docs/assets/conversa.gif" width="100%" alt="ConversaOS, in Portuguese: your AI said it did it, where is the receipt? Someone asks on WhatsApp to organize tomorrow's orders, picks a format, watches a loaf of bread travel to a basket while the work happens, and gets the finished file.">
+  <img src="docs/assets/conversa.gif" width="100%" alt="ConversaOS, in Portuguese: the future of technology is not an app, it is conversation. Someone asks on WhatsApp to organize tomorrow's orders, picks a format, watches a loaf of bread travel to a basket while the work happens, and gets the finished file.">
 </p>
 
 <p align="center"><a href="README.md">Português</a> · English</p>
 
-# You didn't want an AI. You wanted to stop checking.
+# The future of technology isn't an app. It's conversation.
 
-You already know **Prontinho**. That's Brazilian for "all done!", and it's what your AI says two seconds after you ask, whether it did the work or not. The next day your client writes: "where is it?" Prontinho isn't embarrassed. You are. So you start checking everything, and the assistant you hired to save time has turned you into its supervisor.
+**Meet ConversaOS, a conversational operating system.**
 
-Brazil solved this once. Nobody accepts "I already paid". You send the *comprovante*, the payment receipt, and the conversation is over. A receipt isn't about distrust. **It's what lets you forget.**
+First we memorized commands. Then we learned to click. Then to tap, and to download an app for everything. For decades, people learned to speak the machine's language. Now it's the machine's turn.
 
-**ConversaOS is the open system for AI with receipts.** It sits between the model you already use and the person on WhatsApp. It shows the work moving, asks when the decision is theirs, and only confirms an action when there is proof. When there isn't, it says what Prontinho never does: "I don't know."
+Conversation is the only interface nobody has to learn. But chat alone just answers. An operating system **gets things done**: it takes a request, runs it, shows progress, asks for permission and delivers. ConversaOS brings that into the conversation:
 
-This isn't just a hunch. In [a study of 12 models](https://arxiv.org/abs/2609.20812), agents skipped files they were asked to read in **67.9%** of runs, and their final answers were misleading in **80.4%** of those.
+| On a computer | In ConversaOS |
+|---|---|
+| The screen | the conversation, in the WhatsApp people already use |
+| Menus | buttons and lists that show up when there's a choice |
+| Progress bar | one bubble that moves while the work happens |
+| "Allow this?" | the person approves it, right in the chat |
+| Programs | the actions you plug in: create, send, schedule, charge |
+| Theme | the persona: its name, voice and emoji |
+| System log | the receipt for what was done |
 
-> **No receipt, not done.** The first of seven rules in our [manifesto](MANIFESTO.md) (in Portuguese).
+The brain is whatever AI model you already use. ConversaOS doesn't replace Android or Windows: it's the layer that makes a conversation work like a system.
+
+> **Fewer apps. More conversation. Everything done.** Read the [manifesto](MANIFESTO.md) (in Portuguese).
 
 ## The Receipt Test
 
-Seven situations where AI tends to say "done" when it isn't: success, failure, silent failure, double tap, lost response, restart midway, and finding the proof afterwards. ConversaOS scores 7 out of 7. Prontinho, a naive bot we wrote as an example, scores 0. Run `npm run comprovante -- ./my-system.js` to [score yours](docs/TESTE-DO-COMPROVANTE.md).
+Seven situations where AI tends to say "done" when it isn't: success, failure, silent failure, double tap, lost response, restart midway, and finding the proof afterwards. ConversaOS scores 7 out of 7. A naive bot we wrote as an example scores 0. Run `npm run comprovante -- ./my-system.js` to [score yours](docs/TESTE-DO-COMPROVANTE.md).
 
 ## See it work
 

@@ -1,7 +1,7 @@
 {
   "name": "conversaos",
   "version": "0.1.0",
-  "description": "O sistema aberto de IA com comprovante: progresso honesto, escolhas e ações com prova, dentro do WhatsApp.",
+  "description": "Sistema operacional conversacional, de código aberto: pedidos, escolhas, progresso e ações com comprovante, dentro do WhatsApp.",
   "type": "module",
   "license": "MIT",
   "engines": { "node": ">=22.14.0" },

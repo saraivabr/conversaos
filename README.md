@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/conversa.gif" width="100%" alt="ConversaOS. Sua IA disse que fez. Cadê o comprovante? Uma pessoa pede no WhatsApp para organizar os pedidos de amanhã, escolhe o formato, vê um pão andar até a cesta enquanto o trabalho acontece e recebe o arquivo com o comprovante.">
+  <img src="docs/assets/conversa.gif" width="100%" alt="ConversaOS. O futuro da tecnologia não é um app. É conversar. Uma pessoa pede no WhatsApp para organizar os pedidos de amanhã, escolhe o formato, vê um pão andar até a cesta enquanto o trabalho acontece e recebe o arquivo com o comprovante.">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="MANIFESTO.md"><b>Manifesto</b></a> ·
-  <a href="#o-teste-do-comprovante">O teste</a> ·
+  <a href="#dá-para-confiar">O teste</a> ·
   <a href="#veja-funcionando">Veja funcionando</a> ·
   <a href="#como-funciona">Como funciona</a> ·
   <a href="#ponha-no-seu-projeto">Ponha no seu projeto</a> ·
@@ -21,34 +21,44 @@
 
 ---
 
-# Você não queria uma IA. Queria parar de conferir.
+# O futuro da tecnologia não é um app. É conversar.
 
-Você já conhece o **Prontinho**.
+**Conheça o ConversaOS, um sistema operacional conversacional.**
 
-Você pede. Ele responde em dois segundos: *"Prontinho, já enviei! ✨"*. Simpático, rápido, seguro de si. Você fecha o celular e segue a vida.
+Primeiro, a gente decorou comandos. Depois, aprendeu a clicar. Depois, a tocar na tela e a baixar um app para cada coisa: um para pedir, um para pagar, um para agendar, um para reclamar dos outros.
 
-No dia seguinte, o cliente pergunta: *"cadê?"*
+Em cada um, a mesma história: criar conta, lembrar a senha, achar o botão. **Por décadas, foi a gente que aprendeu a língua da máquina.**
 
-O Prontinho não sente vergonha. **Quem passa vergonha é você.** Então você começa a abrir, olhar, perguntar de novo. Contratou uma IA para ter menos trabalho e virou fiscal dela.
+Agora é a vez dela.
 
-O problema nunca foi a IA ser burra. É ela falar "pronto" com a mesma cara, tendo feito ou não.
+Conversar é a única interface que ninguém precisa aprender. Sua avó já sabe usar. Seu cliente já está com ela aberta. Você só diz o que quer.
 
-## A gente já resolveu isso uma vez
+## Mas conversa sozinha não faz nada
 
-Ninguém aceita só um "já paguei". A pessoa manda o comprovante do Pix, e a conversa acaba ali. Ninguém fica com o pé atrás, ninguém cobra de novo.
+Um chat responde. Um sistema operacional **faz acontecer**: recebe o pedido, põe para rodar, mostra o andamento, pede permissão e entrega.
 
-O comprovante não serve para desconfiar. **Serve para poder esquecer.**
+O ConversaOS traz isso para dentro da conversa:
 
-**O ConversaOS leva isso para a IA.** Ele fica entre o modelo que você já usa e a pessoa no WhatsApp. Mostra o trabalho andando. Pergunta quando a decisão é dela. E só confirma uma ação quando tem prova. Se não tem, ele diz a frase que o Prontinho nunca diz: *"não sei"*.
+| No computador | No ConversaOS |
+|---|---|
+| A tela | a conversa, no WhatsApp que a pessoa já usa |
+| Os menus | botões e listas que aparecem na hora da escolha |
+| A barra de progresso | um balão que anda enquanto o trabalho acontece |
+| "Deseja permitir?" | a pessoa aprova antes, na própria conversa |
+| Os programas | as ações que você conecta: criar, enviar, agendar, cobrar |
+| O tema | a persona, com o nome, o jeito e os emojis que você escolher |
+| O registro do sistema | o comprovante do que foi feito |
 
-> ### Sem comprovante, não está pronto.
-> Isso é **IA com comprovante**. Leia o [manifesto](MANIFESTO.md).
+O cérebro é o modelo de IA que você já usa. O ConversaOS é o que transforma a fala dele em trabalho feito.
 
-## O Prontinho mora na sua IA?
+> ### Menos apps. Mais conversa. Tudo feito.
+> Leia o [manifesto](MANIFESTO.md).
 
-Tem jeito de descobrir. São sete situações e uma nota:
+## Dá para confiar?
 
-| Situação | [Prontinho](examples/teste/robo-ingenuo.js) | ConversaOS |
+Se a conversa vai ser o sistema, "pronto" precisa ser verdade. Por isso o ConversaOS só confirma uma ação com comprovante, e a régua é pública:
+
+| Situação | [Robô ingênuo](examples/teste/robo-ingenuo.js) | ConversaOS |
 |---|:---:|:---:|
 | Deu certo: mostra o comprovante | ❌ | ✅ |
 | Deu errado: diz que falhou | ❌ | ✅ |
@@ -59,7 +69,7 @@ Tem jeito de descobrir. São sete situações e uma nota:
 | Achar a prova: procura antes de confirmar | ❌ | ✅ |
 | **Nota** | **0 de 7** | **7 de 7** |
 
-O Prontinho da tabela é um robô de exemplo que nós escrevemos, com os erros mais fáceis de cometer. Falta uma coluna: **a da sua IA**.
+O robô ingênuo é um exemplo nosso, com os erros mais fáceis de cometer. Rode o mesmo teste no seu sistema:
 
 ```bash
 npm run comprovante -- ./meu-sistema.js
@@ -67,7 +77,7 @@ npm run comprovante -- ./meu-sistema.js
 
 [Como testar a sua, e o que a nota não mede](docs/TESTE-DO-COMPROVANTE.md).
 
-E não é implicância nossa. Em [um estudo com 12 modelos](https://arxiv.org/abs/2609.20812), os agentes pularam arquivos que deveriam ler em **67,9%** das execuções. Nessas, a resposta final passou a impressão errada em **80,4%** das vezes.
+Por que isso importa: em [um estudo com 12 modelos](https://arxiv.org/abs/2609.20812), os agentes pularam arquivos que deveriam ler em **67,9%** das execuções. Nessas, a resposta final passou a impressão errada em **80,4%** das vezes.
 
 ## Veja funcionando
 
@@ -202,26 +212,27 @@ A persona é um JSON. Copie a [padaria](personas/padaria.json), troque os emojis
 
 ## De onde veio
 
-O ConversaOS nasceu dentro do [Jesus](https://eijesus.com), criado por [Fellipe Saraiva](https://saraiva.ai): você pede no WhatsApp, o Jesus resolve. Quando a IA para de conversar e começa a trabalhar, a pergunta muda. Deixa de ser "o que você acha?" e vira "e aí, foi?". Este motor existe para responder essa pergunta com a verdade.
+O ConversaOS nasceu dentro do [Jesus](https://eijesus.com), criado por [Fellipe Saraiva](https://saraiva.ai): você pede no WhatsApp, o Jesus resolve. Ali ficou claro que ninguém sentia falta de mais um app. As pessoas queriam falar e ver resolvido.
 
 Aqui está o motor, reescrito para funcionar com qualquer persona. A voz e os dados do Jesus não fazem parte do repositório. O projeto também não tem relação com outras empresas de nome parecido.
 
 ## Em que pé está
 
-Versão 0.1: funciona, mas a interface ainda pode mudar.
+Versão 0.1. Ele não substitui o Android nem o Windows: é a camada que faz a conversa funcionar como sistema. Já funciona, mas a interface de programação ainda pode mudar.
 
 - [x] Painel, menus, ações, personas e ligação com o Baileys
+- [ ] Conectores prontos para agenda, pagamentos e arquivos
 - [ ] Plugin para o OpenClaw
 - [ ] API oficial do WhatsApp
 - [ ] Voz
 
 A aparência dos botões e das listas muda conforme o celular e a versão do WhatsApp. Teste no seu antes de depender deles.
 
-## Ajude a aposentar o Prontinho
+## Construa o futuro conversando
 
 Criar uma persona é o jeito mais fácil de começar: é só um JSON e não precisa saber programar. Uma pizzaria? Um escritório de contabilidade? Uma oficina?
 
-Veja o [guia de contribuição](CONTRIBUTING.md) ou [abra uma issue](https://github.com/saraivabr/conversaos/issues) com a nota do seu sistema no Teste do Comprovante. Nota baixa também vale: admitir já é mais do que o Prontinho faria.
+Veja o [guia de contribuição](CONTRIBUTING.md) ou [abra uma issue](https://github.com/saraivabr/conversaos/issues) com a nota do seu sistema no Teste do Comprovante. Nota baixa também vale: é assim que a régua melhora.
 
 ---
 
