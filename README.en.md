@@ -52,6 +52,8 @@ Run ConversaOS on your own server with Docker, scan the QR code and paste one MC
 - **Action:** stored in SQLite, survives a crash, and needs a receipt to be confirmed.
 - **Persona:** name, lines and emoji in a JSON file.
 
+> **Not yet tested on a real phone:** buttons, lists and audio pass the automated tests but have not been validated on a real WhatsApp. Try them with a separate number before relying on them.
+
 ## Use it
 
 Not on npm yet. Install from GitHub with `npm install github:saraivabr/conversaos`.

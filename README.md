@@ -254,7 +254,7 @@ O foco do estágio 1 é um só: **fazer do WhatsApp um sistema completo**. O [ma
 - [ ] **0.3 · Trabalho:** várias tarefas, memória, limites e "desfazer"
 - [ ] **0.4 · Mundo:** agenda, Pix, grupos e iniciativa
 
-A aparência dos botões e das listas muda conforme o celular e a versão do WhatsApp. Teste no seu antes de depender deles.
+> **Ainda não testado em celular de verdade:** botões, listas e áudio passam nos testes automáticos, mas ainda não foram validados em um WhatsApp real. A aparência muda conforme o celular e a versão do aplicativo. Teste com um número separado antes de depender deles.
 
 ## Construa o futuro conversando
 
