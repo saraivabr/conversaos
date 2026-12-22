@@ -40,8 +40,9 @@ cd conversaos
 npm run demo
 ```
 
-## The four pieces
+## The five pieces
 
+- **Kernel:** our own agent loop. It joins split messages, uses tools, accepts corrections midway, asks before acting and resumes after a crash. Try it with `CONVERSAOS_URL=http://localhost:11434/v1 CONVERSAOS_MODELO=qwen3 npm start` ([docs, in Portuguese](docs/NUCLEO.md)).
 - **Panel:** one bubble per task, edited in place.
 - **Menu:** buttons or a list. A tap only carries identifiers; the action comes from your server.
 - **Action:** stored in SQLite, survives a crash, and needs a receipt to be confirmed.

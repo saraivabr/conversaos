@@ -3,6 +3,6 @@
   "private": true,
   "type": "module",
   "engines": { "node": ">=22.14.0" },
-  "scripts": { "start": "node --no-warnings index.js" },
+  "scripts": { "start": "node --no-warnings index.js", "assistente": "node --no-warnings assistente.js" },
   "dependencies": { "baileys": "7.0.0-rc14", "qrcode-terminal": "0.12.0" }
 }

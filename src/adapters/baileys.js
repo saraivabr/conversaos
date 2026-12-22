@@ -49,3 +49,34 @@ export function readSelection(event) {
     return typeof menuId === 'string' && typeof optionId === 'string' ? { menuId, optionId } : undefined;
   } catch { return undefined; }
 }
+
+const user = jid => String(jid ?? '').split('@')[0].split(':')[0];
+
+/**
+ * Traduz uma mensagem do Baileys para o evento do núcleo. Devolve undefined quando não há o que responder.
+ * me: os identificadores do próprio número (sock.user.id e sock.user.lid). download: baixa o arquivo, só se alguém for abrir.
+ */
+export function readEvent(event, { me = [], download } = {}) {
+  const { key } = event ?? {};
+  const chat = key?.remoteJid;
+  if (!key?.id || key.fromMe || !chat || chat === 'status@broadcast' || chat.endsWith('@newsletter')) return undefined;
+  const group = chat.endsWith('@g.us');
+  const actor = group ? key.participant : chat;
+  if (!actor) return undefined;
+  const message = unwrap(event.message);
+  const selection = readSelection(event);
+  const kind = ['audio', 'image', 'document'].find(name => message[`${name}Message`]);
+  const content = kind ? message[`${kind}Message`] : message.extendedTextMessage;
+  const text = message.conversation ?? message.extendedTextMessage?.text ?? content?.caption;
+  if (!selection && !text && !kind) return undefined;
+  const context = content?.contextInfo ?? {};
+  const quotedMessage = unwrap(context.quotedMessage);
+  const quoted = quotedMessage.conversation ?? quotedMessage.extendedTextMessage?.text;
+  const mine = new Set(me.filter(Boolean).map(user));
+  const addressed = !group || mine.has(user(context.participant)) || (context.mentionedJid ?? []).some(jid => mine.has(user(jid)));
+  return {
+    id: key.id, chat, actor, group, addressed,
+    ...(selection ? { selection } : {}), ...(!selection && text ? { text } : {}), ...(quoted ? { quoted } : {}),
+    ...(kind ? { media: { kind, mime: content.mimetype, ...(download ? { read: () => download(event) } : {}) } } : {}),
+  };
+}

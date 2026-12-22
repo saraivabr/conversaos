@@ -6,15 +6,17 @@
   "license": "MIT",
   "engines": { "node": ">=22.14.0" },
   "repository": { "type": "git", "url": "git+https://github.com/saraivabr/conversaos.git" },
-  "keywords": ["whatsapp", "conversational-ui", "ai-agents", "human-in-the-loop", "progress", "openclaw", "baileys"],
+  "keywords": ["whatsapp", "conversational-ui", "ai-agents", "human-in-the-loop", "progress", "baileys"],
   "exports": {
     ".": "./src/index.js",
     "./baileys": "./src/adapters/baileys.js",
     "./local-files": "./src/adapters/local-files.js",
-    "./teste": "./src/teste.js"
+    "./teste": "./src/teste.js",
+    "./openai": "./src/models/openai.js"
   },
   "files": ["src", "personas", "docs", "MANIFESTO.md", "SECURITY.md"],
   "scripts": {
+    "start": "node --no-warnings examples/assistente/index.js",
     "test": "node --test",
     "demo": "node examples/terminal.js",
     "comprovante": "node --no-warnings examples/teste/index.js"

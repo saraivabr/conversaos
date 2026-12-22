@@ -94,6 +94,16 @@ Uma conversa inteira roda no terminal e cria um arquivo de verdade no seu comput
 
 Quer ver no celular? O [roteiro no WhatsApp](examples/whatsapp/README.md) mostra cada peça em nove testes, com um número de teste.
 
+## Converse com ele
+
+O núcleo é nosso, sem depender de outro sistema de agentes. Escolha uma IA no formato da OpenAI que saiba usar ferramentas e converse pelo terminal. Com um modelo local no Ollama:
+
+```bash
+CONVERSAOS_URL=http://localhost:11434/v1 CONVERSAOS_MODELO=qwen3 npm start
+```
+
+Mande três mensagens seguidas, mude de ideia no meio, diga "para". Ele junta, corrige e para. Antes de agir, pede licença. [Como o núcleo funciona](docs/NUCLEO.md).
+
 ## Como funciona
 
 ```mermaid
@@ -108,8 +118,9 @@ flowchart LR
   D -.-> P["📦 Painel<br/>mostra andando"]
 ```
 
-São quatro peças, testadas a cada mudança, inclusive com 1.000 tarefas aleatórias cheias de queda, recusa e trava. Use todas ou só a que faltar no seu projeto:
+São cinco peças, testadas a cada mudança, inclusive com quedas, recusas e toques repetidos em ordem aleatória. Use todas ou só a que faltar no seu projeto:
 
+- **Núcleo:** conversa, usa as ferramentas, aceita correção no meio e volta de uma queda.
 - **Painel:** um balão por tarefa, sempre o mesmo, editado no lugar.
 - **Menu:** botões ou lista. O toque volta só com identificadores, e a ação sai do seu servidor.
 - **Ação:** fica salva em SQLite, sobrevive a uma queda e só se confirma com comprovante.
@@ -224,7 +235,7 @@ Versão 0.1. Ele não substitui o Android nem o Windows: é a camada que faz a c
 O foco do estágio 1 é um só: **fazer do WhatsApp um sistema completo**. O [mapa do sistema](docs/SISTEMA.md) mostra as 11 áreas e os 70 recursos, com o que já existe e o que falta:
 
 - [x] **0.1 · Peças:** painel, menus, ações, personas e comprovante
-- [ ] **0.2 · Conversa:** ouvir áudio, texto e foto, entender e responder
+- [ ] **0.2 · Conversa:** o núcleo já conversa e age; faltam foto, áudio testado e a prova no celular
 - [ ] **0.3 · Trabalho:** várias tarefas, memória, limites e "desfazer"
 - [ ] **0.4 · Mundo:** agenda, Pix, grupos e iniciativa
 

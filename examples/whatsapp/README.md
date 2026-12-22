@@ -17,3 +17,15 @@ npm start
 3. Siga a conversa.
 
 O programa só responde à conversa que mandou o código. O resultado fica em `work/resultado.json`. Ao terminar, apague a pasta `work/` e remova o aparelho em **Aparelhos conectados**.
+
+## Converse com o assistente
+
+Depois de `npm install` nesta pasta, escolha a IA e ligue:
+
+```bash
+CONVERSAOS_URL=http://localhost:11434/v1 CONVERSAOS_MODELO=qwen3 npm run assistente
+```
+
+Leia o QR code com o número de teste. De outro WhatsApp, mande o código `entrar 000000` que aparecer na tela. Quem não mandar o código não recebe resposta e não é gravado.
+
+Para ouvir áudio, informe também `CONVERSAOS_MODELO_AUDIO`, se a sua IA tiver transcrição. As conversas ficam na pasta `work`, que o git ignora, e vão para a IA escolhida.

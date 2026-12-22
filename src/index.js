@@ -1,3 +1,4 @@
+export { createKernel } from './kernel.js';
 export { createProgressPanel, renderTrail } from './progress-panel.js';
 export { definePersona, neutral, COPY_KEYS } from './personas.js';
 export { buildMenu, parseSelection, MenuError } from './menus.js';

@@ -2,13 +2,13 @@
 
 **Estágio 1: WhatsApp.** Este é o mapa de tudo o que o ConversaOS precisa ter para ser um sistema operacional conversacional completo: **11 áreas e 70 recursos**.
 
-✅ já existe e tem teste (13) · 🟡 existe em parte (1) · ⬜ falta construir (56)
+✅ já existe e tem teste (27) · 🟡 existe em parte (15) · ⬜ falta construir (28)
 
 Nenhum recurso foi confirmado ainda em um celular de verdade pelo [roteiro no WhatsApp](../examples/whatsapp/README.md).
 
 ## Onde estamos
 
-As mãos e o rosto existem: menus, painel, ações e comprovante. **Falta o miolo**, o ciclo que recebe a mensagem, entende, decide e responde. Hoje quem usa o ConversaOS precisa escrever essa parte. Por isso ela vem primeiro.
+O **miolo** existe: o [núcleo](NUCLEO.md) recebe a mensagem, entende, pede licença, age e responde, com código próprio. Já dá para conversar com ele pelo terminal. Falta provar no celular, com áudio de verdade, e completar o que está em amarelo.
 
 ## 1. Ouvir
 
@@ -16,14 +16,14 @@ A pessoa fala como quiser. O sistema dá conta. *(versão 0.2)*
 
 | | Recurso | O que a pessoa sente |
 |:---:|---|---|
-| ⬜ | **Texto picado** | espera a pessoa terminar as cinco mensagens seguidas antes de agir |
-| ⬜ | **Áudio** | transcreve, entende vários pedidos no mesmo áudio e confirma o que entendeu |
-| ⬜ | **Foto e documento** | lê nota, contrato, print e planilha |
+| ✅ | **Texto picado** | espera a pessoa terminar as cinco mensagens seguidas antes de agir |
+| 🟡 | **Áudio** | transcreve com o serviço que você ligar; falta testar com áudio real |
+| 🟡 | **Foto e documento** | a entrada existe; falta quem leia o arquivo |
 | ⬜ | **Localização e contato** | usa como dado do pedido, sem pedir para digitar |
-| ⬜ | **Resposta citada** | "esse aqui" aponta para a mensagem certa |
+| ✅ | **Resposta citada** | "esse aqui" aponta para a mensagem certa |
 | ⬜ | **Reação como comando** | 👍 aprova, ❌ cancela, 🔁 refaz; só quando combinado antes |
 | ⬜ | **Mensagem editada ou apagada** | o pedido muda junto, se ainda der tempo |
-| ⬜ | **Mensagem repetida** | o WhatsApp manda duas vezes, o sistema trata uma |
+| ✅ | **Mensagem repetida** | o WhatsApp manda duas vezes, o sistema trata uma |
 
 ## 2. Entender
 
@@ -31,11 +31,11 @@ O miolo do sistema: transforma fala em intenção, e intenção em trabalho. *(v
 
 | | Recurso | O que a pessoa sente |
 |:---:|---|---|
-| ⬜ | **Ciclo da conversa** | mensagem → intenção → ação → resposta, com qualquer modelo de IA |
-| ⬜ | **Perguntar só o que falta** | uma pergunta por vez, com o que já sabe preenchido |
-| ⬜ | **Vários pedidos juntos** | separa, ordena e avisa o que vai fazer |
-| ⬜ | **Mudança de ideia** | "não, espera, é para sexta" corrige sem começar de novo |
-| ⬜ | **Dúvida honesta** | quando não entende, oferece as opções mais prováveis em vez de chutar |
+| ✅ | **Ciclo da conversa** | mensagem → intenção → ação → resposta, com qualquer modelo de IA |
+| 🟡 | **Perguntar só o que falta** | o modelo é instruído a fazer uma pergunta por vez |
+| 🟡 | **Vários pedidos juntos** | executa em ordem; falta avisar o plano antes |
+| ✅ | **Mudança de ideia** | "não, espera, é para sexta" corrige sem começar de novo |
+| 🟡 | **Dúvida honesta** | o modelo pode oferecer opções para tocar; depende dele |
 
 ## 3. Mostrar
 
@@ -47,12 +47,12 @@ A interface nasce na hora, no formato que a escolha pede. *(versão 0.2)*
 | ✅ | **Painel de progresso** | um balão só, que anda e conta a verdade |
 | ✅ | **Persona** | nome, jeito e emojis em um arquivo |
 | ✅ | **Modo sério** | corta a graça quando o assunto pede |
-| ⬜ | **Formato automático** | o sistema escolhe entre texto, botões, lista ou carrossel |
+| 🟡 | **Formato automático** | escolhe entre botões e lista; falta carrossel |
 | ⬜ | **Carrossel** | cartões com foto para produto, horário ou opção |
 | ⬜ | **Formulário** | vários campos em uma tela só, sem sair do WhatsApp |
 | ⬜ | **Resposta em áudio** | fala quando a pessoa fala, escreve quando ela escreve |
-| ⬜ | **Digitando** | mostra que está vivo enquanto pensa |
-| ⬜ | **Alternativa em texto** | se o botão não aparecer, responder "2" também funciona |
+| 🟡 | **Digitando** | ligado no Baileys; falta ver no celular |
+| ✅ | **Alternativa em texto** | se o botão não aparecer, responder "2" também funciona |
 
 ## 4. Trabalhar
 
@@ -64,9 +64,9 @@ O que faz disto um sistema, e não um chat: tarefas que vivem sozinhas. *(versã
 | ✅ | **Nunca faz duas vezes** | toque duplo ou reenvio cai na mesma ação |
 | ⬜ | **"O que está rolando?"** | a central de tarefas, em uma mensagem |
 | ⬜ | **Várias tarefas ao mesmo tempo** | cada uma com o seu balão e o seu nome |
-| ⬜ | **Pausar, retomar e cancelar** | com as palavras da pessoa |
+| 🟡 | **Pausar, retomar e cancelar** | "para" cancela; falta pausar e retomar uma tarefa específica |
 | ⬜ | **Desfazer** | volta atrás quando dá, e avisa antes quando não dá |
-| ⬜ | **Agendar e repetir** | "toda segunda às 8h" |
+| ✅ | **Agendar e repetir** | "todo dia às 8h", "toda segunda às 8h" |
 | ⬜ | **Esperar um acontecimento** | "quando o cliente responder, me chama" |
 
 ## 5. Lembrar
@@ -75,11 +75,11 @@ Conversa boa não recomeça do zero. *(versão 0.3)*
 
 | | Recurso | O que a pessoa sente |
 |:---:|---|---|
-| ⬜ | **Memória da conversa** | o que foi combinado, com data |
-| ⬜ | **Memória da pessoa** | preferências e dados que ela autorizou |
+| 🟡 | **Memória da conversa** | lembra as últimas mensagens; falta guardar combinados antigos |
+| 🟡 | **Memória da pessoa** | guarda o que ela pede para lembrar |
 | ⬜ | **Memória do negócio** | preços, horários, regras, com a fonte |
-| ⬜ | **"O que você sabe de mim?"** | mostra tudo em linguagem simples |
-| ⬜ | **"Esquece isso"** | apaga e comprova que apagou |
+| 🟡 | **"O que você sabe de mim?"** | o modelo vê os fatos guardados; falta uma lista feita pelo sistema |
+| 🟡 | **"Esquece isso"** | apaga o fato com comprovante; a conversa antiga continua no banco |
 
 ## 6. Pedir licença
 
@@ -87,10 +87,10 @@ Quem manda é a pessoa. *(versão 0.3)*
 
 | | Recurso | O que a pessoa sente |
 |:---:|---|---|
-| 🟡 | **Aprovação antes do que importa** | existe no menu e no painel; falta virar regra automática por tipo de ação |
+| ✅ | **Aprovação antes do que importa** | toda ação pergunta antes, a menos que você libere |
 | ✅ | **Escolha com validade e dono** | menu vencido ou tocado por outra pessoa não vale |
 | ⬜ | **Papéis** | dono, equipe e cliente podem coisas diferentes |
-| ⬜ | **Limites** | até R$ 100 faz, acima disso pergunta |
+| ✅ | **Limites** | até R$ 100 faz, acima disso pergunta |
 | ⬜ | **Segunda confirmação** | para apagar, pagar e publicar |
 
 ## 7. Fazer
@@ -119,8 +119,8 @@ Sem isto, ninguém solta o volante. *(versão 0.3)*
 | ✅ | **Procurar a prova** | confere no serviço antes de confirmar |
 | ⬜ | **Histórico em português** | quem pediu, quem aprovou, o que aconteceu |
 | ⬜ | **Chamar uma pessoa** | passa a conversa com resumo, e a IA fica quieta |
-| ⬜ | **"Para"** | interrompe os envios na hora |
-| ⬜ | **Defesa contra ordem escondida** | texto dentro de arquivo ou mensagem encaminhada não manda no sistema |
+| ✅ | **"Para"** | interrompe os envios na hora |
+| 🟡 | **Defesa contra ordem escondida** | ação pede licença por padrão; falta separar texto de terceiros de forma mais forte |
 
 ## 9. Tomar iniciativa
 
@@ -139,8 +139,8 @@ A conversa de várias pessoas tem outras regras. *(versão 0.4)*
 
 | | Recurso | O que a pessoa sente |
 |:---:|---|---|
-| ⬜ | **Falar só quando chamado** | por menção ou resposta |
-| ⬜ | **Saber quem pediu** | cada pedido tem dono, e só ele aprova |
+| ✅ | **Falar só quando chamado** | por menção ou resposta |
+| ✅ | **Saber quem pediu** | cada pedido tem dono, e só ele aprova |
 | ⬜ | **Decisão por enquete** | o grupo vota, o sistema executa |
 | ⬜ | **Resumo e pendências** | quem ficou de fazer o quê |
 
@@ -151,11 +151,11 @@ O que ninguém vê e todo mundo sente. *(versão 0.2)*
 | | Recurso | O que a pessoa sente |
 |:---:|---|---|
 | ✅ | **Teste do Comprovante** | sete situações, nota pública |
-| ⬜ | **Uma conversa por vez** | mensagens da mesma pessoa não se atropelam |
-| ⬜ | **Cair e voltar** | reconecta sem perder nem repetir |
-| ⬜ | **Simulador** | testar uma conversa inteira sem celular |
+| ✅ | **Uma conversa por vez** | mensagens da mesma pessoa não se atropelam |
+| 🟡 | **Cair e voltar** | retoma sem repetir ação; falta testar a reconexão no celular |
+| ✅ | **Simulador** | testar uma conversa inteira sem celular |
 | ⬜ | **Painel do dono** | o que está rodando, o que falhou e quanto custou |
-| ⬜ | **Conexão trocável** | o mesmo sistema na API oficial, no Baileys e, no futuro, em outros mensageiros |
+| 🟡 | **Conexão trocável** | o núcleo não depende do WhatsApp; falta ligar a API oficial |
 
 ## A ordem
 
