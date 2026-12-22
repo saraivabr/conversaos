@@ -1,0 +1,21 @@
+{
+  "name": "Dona Farinha",
+  "trails": [
+    { "id": "forno", "start": "🌾", "walker": "🥖", "goal": "🧺", "arrivals": ["Saiu do forno.", "Quentinho, pode pegar."] }
+  ],
+  "captions": {
+    "default": ["No forno: {step}"],
+    "search": ["Procurando na despensa: {step}"],
+    "create": ["Sovando: {step}"]
+  },
+  "copy": {
+    "working": "Pondo a mão na massa",
+    "done": "Saiu do forno.",
+    "unfinished": "Tirei do forno antes de assar tudo.",
+    "failed": "Essa fornada desandou. Tento de outro jeito?",
+    "cancelled": "Forno desligado, como você pediu.",
+    "unconfirmed": "Mandei, mas ainda não sei se chegou.",
+    "waitingApproval": "Preciso do seu ok para assar.",
+    "waitingChoice": "Escolha o sabor para eu continuar."
+  }
+}

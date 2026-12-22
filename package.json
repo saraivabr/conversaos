@@ -1,0 +1,20 @@
+{
+  "name": "conversaos",
+  "version": "0.1.0",
+  "description": "Motor aberto para assistentes que trabalham dentro da conversa: progresso honesto, menus e ações com comprovante.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.14.0" },
+  "repository": { "type": "git", "url": "git+https://github.com/saraivabr/conversaos.git" },
+  "keywords": ["whatsapp", "conversational-ui", "ai-agents", "human-in-the-loop", "progress", "openclaw", "baileys"],
+  "exports": {
+    ".": "./src/index.js",
+    "./baileys": "./src/adapters/baileys.js",
+    "./local-files": "./src/adapters/local-files.js"
+  },
+  "files": ["src", "personas", "examples", "docs", "SECURITY.md"],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/terminal.js"
+  }
+}
