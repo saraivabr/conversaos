@@ -4,19 +4,21 @@
 
 <p align="center"><a href="README.md">Português</a> · English</p>
 
-# Your AI says it's done. Where's the receipt?
+# You didn't want an AI. You wanted to stop checking.
 
-**ConversaOS is the open system for AI with receipts**, built for work that happens inside WhatsApp.
+You already know **Prontinho**. That's Brazilian for "all done!", and it's what your AI says two seconds after you ask, whether it did the work or not. The next day your client writes: "where is it?" Prontinho isn't embarrassed. You are. So you start checking everything, and the assistant you hired to save time has turned you into its supervisor.
 
-In Brazil, every instant payment comes with a *comprovante*, a receipt you send to prove you paid. AI agents just say "all done!" and we take their word for it. In [a study of 12 models](https://arxiv.org/abs/2609.20812), agents skipped files they were asked to read in **67.9%** of runs, and their final answers were misleading in **80.4%** of those.
+Brazil solved this once. Nobody accepts "I already paid". You send the *comprovante*, the payment receipt, and the conversation is over. A receipt isn't about distrust. **It's what lets you forget.**
 
-ConversaOS sits between your AI and the person. It shows the work moving, asks at the right moment, and only confirms an action when there is proof. You keep whatever model you already use.
+**ConversaOS is the open system for AI with receipts.** It sits between the model you already use and the person on WhatsApp. It shows the work moving, asks when the decision is theirs, and only confirms an action when there is proof. When there isn't, it says what Prontinho never does: "I don't know."
+
+This isn't just a hunch. In [a study of 12 models](https://arxiv.org/abs/2609.20812), agents skipped files they were asked to read in **67.9%** of runs, and their final answers were misleading in **80.4%** of those.
 
 > **No receipt, not done.** The first of seven rules in our [manifesto](MANIFESTO.md) (in Portuguese).
 
 ## The Receipt Test
 
-Seven situations where AI tends to say "done" when it isn't: success, failure, silent failure, double tap, lost response, restart midway, and finding the proof afterwards. ConversaOS scores 7 out of 7. A naive bot we wrote as an example scores 0. Run `npm run comprovante -- ./my-system.js` to [score yours](docs/TESTE-DO-COMPROVANTE.md).
+Seven situations where AI tends to say "done" when it isn't: success, failure, silent failure, double tap, lost response, restart midway, and finding the proof afterwards. ConversaOS scores 7 out of 7. Prontinho, a naive bot we wrote as an example, scores 0. Run `npm run comprovante -- ./my-system.js` to [score yours](docs/TESTE-DO-COMPROVANTE.md).
 
 ## See it work
 

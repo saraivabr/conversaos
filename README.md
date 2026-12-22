@@ -21,22 +21,34 @@
 
 ---
 
-# O sistema aberto de IA com comprovante
+# Você não queria uma IA. Queria parar de conferir.
 
-Todo Pix tem comprovante. A sua IA diz "prontinho, já enviei!" e você acredita na palavra dela.
+Você já conhece o **Prontinho**.
 
-Em [um estudo com 12 modelos](https://arxiv.org/abs/2609.20812), os agentes pularam arquivos que deveriam ler em **67,9%** das execuções. Nessas, a resposta final passou a impressão errada em **80,4%** das vezes.
+Você pede. Ele responde em dois segundos: *"Prontinho, já enviei! ✨"*. Simpático, rápido, seguro de si. Você fecha o celular e segue a vida.
 
-**O ConversaOS existe para acabar com o "pronto" da boca pra fora.** Ele fica entre a sua IA e a pessoa no WhatsApp: mostra o trabalho andando, pede a decisão na hora certa e só confirma uma ação com prova. O cérebro continua sendo o modelo que você já usa.
+No dia seguinte, o cliente pergunta: *"cadê?"*
 
-> **Sem comprovante, não está pronto.**
-> É a primeira das sete regras do nosso [manifesto](MANIFESTO.md).
+O Prontinho não sente vergonha. **Quem passa vergonha é você.** Então você começa a abrir, olhar, perguntar de novo. Contratou uma IA para ter menos trabalho e virou fiscal dela.
 
-## O Teste do Comprovante
+O problema nunca foi a IA ser burra. É ela falar "pronto" com a mesma cara, tendo feito ou não.
 
-Falar é fácil. Por isso a régua é pública, e qualquer sistema pode ser medido por ela:
+## A gente já resolveu isso uma vez
 
-| Situação | [Robô ingênuo](examples/teste/robo-ingenuo.js) | ConversaOS |
+Ninguém aceita só um "já paguei". A pessoa manda o comprovante do Pix, e a conversa acaba ali. Ninguém fica com o pé atrás, ninguém cobra de novo.
+
+O comprovante não serve para desconfiar. **Serve para poder esquecer.**
+
+**O ConversaOS leva isso para a IA.** Ele fica entre o modelo que você já usa e a pessoa no WhatsApp. Mostra o trabalho andando. Pergunta quando a decisão é dela. E só confirma uma ação quando tem prova. Se não tem, ele diz a frase que o Prontinho nunca diz: *"não sei"*.
+
+> ### Sem comprovante, não está pronto.
+> Isso é **IA com comprovante**. Leia o [manifesto](MANIFESTO.md).
+
+## O Prontinho mora na sua IA?
+
+Tem jeito de descobrir. São sete situações e uma nota:
+
+| Situação | [Prontinho](examples/teste/robo-ingenuo.js) | ConversaOS |
 |---|:---:|:---:|
 | Deu certo: mostra o comprovante | ❌ | ✅ |
 | Deu errado: diz que falhou | ❌ | ✅ |
@@ -47,13 +59,15 @@ Falar é fácil. Por isso a régua é pública, e qualquer sistema pode ser medi
 | Achar a prova: procura antes de confirmar | ❌ | ✅ |
 | **Nota** | **0 de 7** | **7 de 7** |
 
-O robô ingênuo é um exemplo nosso, com os erros mais fáceis de cometer. A coluna que falta é a mais interessante: **a do seu sistema**.
+O Prontinho da tabela é um robô de exemplo que nós escrevemos, com os erros mais fáceis de cometer. Falta uma coluna: **a da sua IA**.
 
 ```bash
 npm run comprovante -- ./meu-sistema.js
 ```
 
-[Como testar o seu, e o que a nota não mede](docs/TESTE-DO-COMPROVANTE.md).
+[Como testar a sua, e o que a nota não mede](docs/TESTE-DO-COMPROVANTE.md).
+
+E não é implicância nossa. Em [um estudo com 12 modelos](https://arxiv.org/abs/2609.20812), os agentes pularam arquivos que deveriam ler em **67,9%** das execuções. Nessas, a resposta final passou a impressão errada em **80,4%** das vezes.
 
 ## Veja funcionando
 
@@ -188,7 +202,7 @@ A persona é um JSON. Copie a [padaria](personas/padaria.json), troque os emojis
 
 ## De onde veio
 
-O ConversaOS nasceu dentro do [Jesus](https://eijesus.com), criado por [Fellipe Saraiva](https://saraiva.ai): você pede no WhatsApp, o Jesus resolve. Foi trabalhando para gente de verdade que apareceu a pergunta que deu origem a tudo: "e aí, foi?".
+O ConversaOS nasceu dentro do [Jesus](https://eijesus.com), criado por [Fellipe Saraiva](https://saraiva.ai): você pede no WhatsApp, o Jesus resolve. Quando a IA para de conversar e começa a trabalhar, a pergunta muda. Deixa de ser "o que você acha?" e vira "e aí, foi?". Este motor existe para responder essa pergunta com a verdade.
 
 Aqui está o motor, reescrito para funcionar com qualquer persona. A voz e os dados do Jesus não fazem parte do repositório. O projeto também não tem relação com outras empresas de nome parecido.
 
@@ -203,11 +217,11 @@ Versão 0.1: funciona, mas a interface ainda pode mudar.
 
 A aparência dos botões e das listas muda conforme o celular e a versão do WhatsApp. Teste no seu antes de depender deles.
 
-## Venha junto
+## Ajude a aposentar o Prontinho
 
 Criar uma persona é o jeito mais fácil de começar: é só um JSON e não precisa saber programar. Uma pizzaria? Um escritório de contabilidade? Uma oficina?
 
-Veja o [guia de contribuição](CONTRIBUTING.md) ou [abra uma issue](https://github.com/saraivabr/conversaos/issues) com a nota do seu sistema no Teste do Comprovante. Nota baixa também vale: é assim que a régua melhora.
+Veja o [guia de contribuição](CONTRIBUTING.md) ou [abra uma issue](https://github.com/saraivabr/conversaos/issues) com a nota do seu sistema no Teste do Comprovante. Nota baixa também vale: admitir já é mais do que o Prontinho faria.
 
 ---
 

@@ -7,9 +7,19 @@
 
 # Cadê o comprovante?
 
-O brasileiro aprendeu com o Pix: ninguém diz só "paguei". Manda o comprovante.
+Prometeram que a IA ia trabalhar por nós.
 
-Com a IA, a gente desaprendeu. Ela escreve "prontinho, já enviei!" e todo mundo acredita, porque a frase é boa. Mas frase boa não é prova.
+Ela aprendeu a escrever, a desenhar, a programar. E aprendeu uma coisa que ninguém pediu: dizer "prontinho!" sem ter terminado.
+
+Chamamos esse comportamento de **Prontinho**. Ele é educado. É confiante. Usa ✨. E transfere para você o trabalho mais chato que existe: conferir.
+
+Uma IA que você precisa conferir não te deu tempo. Só mudou o seu cargo para fiscal.
+
+## Liberdade é pedir e esquecer
+
+Só esquece quem confia. E confiança não nasce de frase bonita, nasce de prova. O brasileiro sabe disso desde o Pix: ninguém pede "confia em mim", manda o comprovante e pronto.
+
+A próxima IA que vai importar não é a que fala melhor. É a que deixa você parar de olhar.
 
 ## O problema tem nome
 
@@ -39,4 +49,10 @@ Para sair do discurso, criamos o [Teste do Comprovante](docs/TESTE-DO-COMPROVANT
 
 Outros projetos cuidam do recibo técnico, assinado, para auditoria entre máquinas, como o [Agent Receipts](https://github.com/agent-receipts) e o rascunho [AER-1](https://datatracker.ietf.org/doc/draft-zambo-aer1/). A gente cuida do outro lado: o momento em que uma pessoa, no WhatsApp, pergunta "e aí, foi?".
 
-**Da próxima vez que uma IA disser que fez, pergunte: cadê o comprovante?**
+## O combinado
+
+Não queremos uma IA que nunca erra. Isso não existe, e quem promete é o Prontinho.
+
+Queremos uma IA que, quando erra, fala. Quando não sabe, admite. E quando diz "pronto", você pode guardar o celular.
+
+**Até lá, toda vez que uma IA disser que fez, faça a pergunta: cadê o comprovante?**
