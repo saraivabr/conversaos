@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="MANIFESTO.md"><b>Manifesto</b></a> ·
+  <a href="docs/SISTEMA.md"><b>O sistema por dentro</b></a> ·
   <a href="#dá-para-confiar">O teste</a> ·
   <a href="#veja-funcionando">Veja funcionando</a> ·
   <a href="#como-funciona">Como funciona</a> ·
@@ -220,11 +221,12 @@ Aqui está o motor, reescrito para funcionar com qualquer persona. A voz e os da
 
 Versão 0.1. Ele não substitui o Android nem o Windows: é a camada que faz a conversa funcionar como sistema. Já funciona, mas a interface de programação ainda pode mudar.
 
-- [x] Painel, menus, ações, personas e ligação com o Baileys
-- [ ] Conectores prontos para agenda, pagamentos e arquivos
-- [ ] Plugin para o OpenClaw
-- [ ] API oficial do WhatsApp
-- [ ] Voz
+O foco do estágio 1 é um só: **fazer do WhatsApp um sistema completo**. O [mapa do sistema](docs/SISTEMA.md) mostra as 11 áreas e os 70 recursos, com o que já existe e o que falta:
+
+- [x] **0.1 · Peças:** painel, menus, ações, personas e comprovante
+- [ ] **0.2 · Conversa:** ouvir áudio, texto e foto, entender e responder
+- [ ] **0.3 · Trabalho:** várias tarefas, memória, limites e "desfazer"
+- [ ] **0.4 · Mundo:** agenda, Pix, grupos e iniciativa
 
 A aparência dos botões e das listas muda conforme o celular e a versão do WhatsApp. Teste no seu antes de depender deles.
 
