@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo-escuro.svg">
+    <img src="docs/assets/logo.svg" width="260" alt="conversaOS">
+  </picture>
+</p>
+
 # Cadê o comprovante?
 
 O brasileiro aprendeu com o Pix: ninguém diz só "paguei". Manda o comprovante.

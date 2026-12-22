@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="https://github.com/saraivabr/conversaos/actions/workflows/test.yml"><img src="https://github.com/saraivabr/conversaos/actions/workflows/test.yml/badge.svg" alt="Testes"></a>
-  <img src="https://img.shields.io/badge/licen%C3%A7a-MIT-1F6BFF" alt="Licença MIT">
-  <img src="https://img.shields.io/badge/node-%E2%89%A5%2022.14-0B1F4B" alt="Node.js 22.14 ou mais novo">
-  <img src="https://img.shields.io/badge/depend%C3%AAncias-zero-1F6BFF" alt="Zero dependências">
+  <img src="https://img.shields.io/badge/licen%C3%A7a-MIT-1E6FEF" alt="Licença MIT">
+  <img src="https://img.shields.io/badge/node-%E2%89%A5%2022.14-061240" alt="Node.js 22.14 ou mais novo">
+  <img src="https://img.shields.io/badge/depend%C3%AAncias-zero-1E6FEF" alt="Zero dependências">
 </p>
 
 <p align="center">
@@ -210,5 +210,12 @@ Criar uma persona é o jeito mais fácil de começar: é só um JSON e não prec
 Veja o [guia de contribuição](CONTRIBUTING.md) ou [abra uma issue](https://github.com/saraivabr/conversaos/issues) com a nota do seu sistema no Teste do Comprovante. Nota baixa também vale: é assim que a régua melhora.
 
 ---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo-escuro.svg">
+    <img src="docs/assets/logo.svg" width="180" alt="conversaOS">
+  </picture>
+</p>
 
 <p align="center"><a href="LICENSE">Licença MIT</a> · Feito no Brasil 🇧🇷</p>
