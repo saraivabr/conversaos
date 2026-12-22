@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
-import { buildMenu, definePersona, neutral } from '../src/index.js';
+import { buildMenu, createProgressPanel, definePersona, neutral } from '../src/index.js';
 import { createBaileysTransport, readSelection } from '../src/adapters/baileys.js';
 
 const scope = { tenantId: 't', profileId: 'p', accountId: 'a', actorId: 'u' };
@@ -40,4 +40,12 @@ test('transporte envia, edita e manda menu pela conexão recebida', async () => 
   assert.deepEqual(calls[1], ['conversa@g.us', { text: 'olá', edit: key }]);
   assert.equal((await transport.sendMenu(buildMenu({ id: 'm1', scope, body: 'E aí?', options }))).id, 'menu');
   assert.equal(calls[2][2].additionalNodes[0].tag, 'biz');
+});
+
+test('a persona também troca a palavra "etapa"', async () => {
+  const seen = [];
+  const panel = createProgressPanel({ persona: definePersona({ ...neutral, stepWords: ['step', 'steps'] }), send: async text => { seen.push(text); return { id: '1' }; }, edit: async text => { seen.push(text); } });
+  panel.stepStart('a', { label: 'read' }); await panel.flush(); panel.stepEnd('a'); await panel.finish('done');
+  assert.match(seen.at(-1), /1 step ·/);
+  assert.throws(() => definePersona({ ...neutral, stepWords: ['step'] }), /stepWords/);
 });

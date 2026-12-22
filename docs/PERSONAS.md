@@ -6,6 +6,7 @@ Uma persona é um arquivo JSON em `personas/`. Copie [`padaria.json`](../persona
 - **`trails`**: as trilhas. Cada uma tem um começo (`start`), quem anda (`walker`), um destino (`goal`) e as frases de chegada (`arrivals`). Com `categories`, a trilha só aparece naquele tipo de tarefa.
 - **`captions`**: frases por tipo de etapa. `{step}` vira o nome da etapa. `default` vale para o resto.
 - **`copy`**: frases de estado. Todas são obrigatórias, inclusive as de falha.
+- **`stepWords`**: opcional. O singular e o plural de "etapa", para outro idioma: `["step", "steps"]`.
 
 ```js
 import { readFile } from 'node:fs/promises';

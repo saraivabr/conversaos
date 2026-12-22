@@ -90,7 +90,7 @@ export function createProgressPanel({
     const done = count('done');
     const seconds = Math.max(1, Math.round((now() - (startedAt ?? now())) / 1000));
     const time = seconds < 60 ? `${seconds} s` : `${Math.floor(seconds / 60)} min${seconds % 60 ? ` ${seconds % 60} s` : ''}`;
-    return [...(done ? [`${done} ${done === 1 ? 'etapa' : 'etapas'}`] : []), time].join(' · ');
+    return [...(done ? [`${done} ${persona.stepWords[done === 1 ? 0 : 1]}`] : []), time].join(' · ');
   }
 
   function caption() {
@@ -113,7 +113,7 @@ export function createProgressPanel({
     else if (!complete) text = persona.copy[outcome === 'done' ? 'unfinished' : outcome];
     else {
       arrival ??= serious ? persona.copy.done : pick(trail.arrivals);
-      text = `${result || arrival} · ${summary()}`;
+      text = `${(result || arrival).replace(/\.$/, '')} · ${summary()}`;
     }
     if (serious) return text;
     return `${renderTrail(trail, fraction(), ended && complete)}\n> ${text}`;

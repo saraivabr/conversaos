@@ -107,7 +107,7 @@ test('assunto sério tira a trilha e a graça', async () => {
   panel.stepStart('a', { label: 'verificando o prazo' }); await panel.flush();
   assert.equal(log[0][1], 'verificando o prazo');
   panel.stepEnd('a'); await panel.finish('done');
-  assert.match(log.at(-1)[1], /^Pronto\. · 1 etapa/);
+  assert.match(log.at(-1)[1], /^Pronto · 1 etapa/);
 });
 
 test('rótulo perde formatação e quebra de linha; métrica com erro não derruba nada', async () => {

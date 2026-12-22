@@ -35,8 +35,11 @@ export function definePersona(input) {
   });
   const captions = { default: ['{step}'], ...input.captions };
   const copy = input.copy ?? {};
+  const stepWords = lines(input.stepWords ?? ['etapa', 'etapas'], 'stepWords');
+  if (stepWords.length !== 2) bad('stepWords precisa do singular e do plural.');
   return Object.freeze({
     name: line(input.name, 'name', 40),
+    stepWords,
     trails: Object.freeze(trails),
     captions: Object.freeze(Object.fromEntries(Object.entries(captions).map(([key, value]) => [key, lines(value, `captions.${key}`)]))),
     copy: Object.freeze(Object.fromEntries(COPY_KEYS.map(key => [key, line(copy[key], `copy.${key}`)]))),
